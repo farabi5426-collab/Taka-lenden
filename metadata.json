@@ -1,0 +1,6 @@
+{
+  "name": "TakaLedger",
+  "description": "Personal Expense & Balance Tracker in Bangladeshi Taka (৳) with real-time Firebase sync and interactive analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
